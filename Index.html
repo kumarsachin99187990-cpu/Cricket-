@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Cricket | Book Cricket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game">
+
+    <header>
+      <div class="logo">PAGE<span>CRICKET</span></div>
+      <p class="tagline">A GAME BETWEEN PAGES & RUNS</p>
+      <h1>Book <span>Cricket.</span></h1>
+      <p class="subtitle">Flip a page. Score some runs. Make history.</p>
+    </header>
+
+    <section class="scoreboard">
+
+      <div class="score-main">
+        <div>
+          <span class="label">YOUR SCORE</span>
+          <h2><span id="runs">0</span><small> / <span id="wickets">0</span> W</small></h2>
+        </div>
+        <div class="overs">
+          <span class="label">BALLS</span>
+          <strong id="balls">0</strong>
+        </div>
+      </div>
+
+      <div class="target-box" id="targetBox">
+        <span class="label">TARGET</span>
+        <strong id="target">--</strong>
+      </div>
+
+    </section>
+
+    <section class="game-area">
+
+      <div class="book-card">
+        <div class="book-top">
+          <span>THE GAME BOOK</span>
+          <span id="inningsLabel">1ST INNINGS</span>
+        </div>
+
+        <div class="book-content">
+          <div class="page-number" id="pageNumber">?</div>
+          <p id="resultText">Your next page awaits...</p>
+          <span class="page-hint">RANDOM PAGE NUMBER</span>
+        </div>
+
+        <div class="book-bottom">
+          <span>PAGE CRICKET CLUB</span>
+          <span>EST. 2026</span>
+        </div>
+      </div>
+
+      <button class="flip-btn" id="playBtn">
+        Flip the page <span>↗</span>
+      </button>
+
+      <p class="game-message" id="gameMessage">
+        Tap the button to start your innings.
+      </p>
+
+    </section>
+
+    <section class="match-info">
+
+      <div class="info-heading">
+        <h3>Match details</h3>
+        <span>LIVE</span>
+      </div>
+
+      <div class="info-grid">
+        <div>
+          <span>OVERS</span>
+          <strong>2</strong>
+        </div>
+        <div>
+          <span>WICKETS</span>
+          <strong>2</strong>
+        </div>
+        <div>
+          <span>FORMAT</span>
+          <strong>BOOK T20</strong>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="history-section">
+      <h3>Ball by ball</h3>
+      <div class="history" id="history">
+        <p class="empty-history">Your match history will appear here.</p>
+      </div>
+    </section>
+
+    <button class="restart-btn" id="restartBtn">
+      ↻ Restart Match
+    </button>
+
+    <footer>
+      MADE FOR THE LOVE OF CRICKET
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
